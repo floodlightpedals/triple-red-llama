@@ -574,158 +574,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Potentiometer_Small"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "RV"
-				(at -4.445 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_Potentiometer_Small"
-				(at -2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Potentiometer"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "resistor variable"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Potentiometer*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_Potentiometer_Small_0_1"
-				(rectangle
-					(start 0.762 1.8034)
-					(end -0.762 -1.8034)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.889 0) (xy 0.635 0) (xy 1.651 0.381) (xy 1.651 -0.381) (xy 0.635 0) (xy 0.889 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "R_Potentiometer_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 0.635)
-					(name "1"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 0.635)
-					(name "3"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 0.9906)
-					(name "2"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R_Small_US"
 			(pin_numbers
 				(hide yes)
@@ -1181,6 +1029,166 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Floodlight_Custom_Symbols:Alpha_RV16AF-41"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "VR"
+				(at -4.445 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Alpha_RV16AF-41"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Floodlight_Custom_Footprints:Alpha_RV16AF-41"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://cdn-blog.adafruit.com/uploads/2022/01/Taiwan-Alpha-16mm-pots-datasheet.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Potentiometer"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Control Name" "control_name_here"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resistor variable"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Alpha_RV16AF-41_0_1"
+				(rectangle
+					(start 0.762 1.8034)
+					(end -0.762 -1.8034)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.889 0) (xy 0.635 0) (xy 1.651 0.381) (xy 1.651 -0.381) (xy 0.635 0) (xy 0.889 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "Alpha_RV16AF-41_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.635)
+					(name "1"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.635)
+					(name "3"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 0.9906)
+					(name "2"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Mechanical:MountingHole_Pad"
 			(pin_numbers
 				(hide yes)
@@ -1600,12 +1608,6 @@
 		(uuid "1e041b6b-2483-414b-90b1-008b710bc28a")
 	)
 	(junction
-		(at 143.51 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "20a82058-deea-4115-9d85-f3b417089e12")
-	)
-	(junction
 		(at 172.72 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1618,6 +1620,12 @@
 		(uuid "299f47d3-e928-4e1d-9a36-181458173530")
 	)
 	(junction
+		(at 231.14 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b85bb93-5b03-4bdf-b319-ce2b0826315c")
+	)
+	(junction
 		(at 62.23 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1628,6 +1636,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "31414924-78b6-43da-b999-36c0bc490935")
+	)
+	(junction
+		(at 60.96 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a0d6111-4e11-4229-8c95-96a814824a84")
 	)
 	(junction
 		(at 22.86 77.47)
@@ -1657,7 +1671,7 @@
 		(at 184.15 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6a15a332-953f-49f1-bae2-609f348e79c8")
+		(uuid "6915e3c7-6397-4459-a79a-c2080ee9cb52")
 	)
 	(junction
 		(at 217.17 80.01)
@@ -1672,12 +1686,6 @@
 		(uuid "70fdd7b5-0125-401e-9362-a0a4462dc833")
 	)
 	(junction
-		(at 60.96 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "729c8767-a34a-43af-826d-3f66dcd97edd")
-	)
-	(junction
 		(at 232.41 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1688,6 +1696,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79a8ca42-711e-45cb-8b88-4cac1914eb79")
+	)
+	(junction
+		(at 143.51 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a9ac738-021b-4c99-ad59-0fda4e7e573b")
 	)
 	(junction
 		(at 90.17 63.5)
@@ -1754,12 +1768,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "add6a5c0-3799-4f5e-8c35-5da3913cc997")
-	)
-	(junction
-		(at 231.14 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "af31541e-b6df-4db5-a3c9-64ad60170113")
 	)
 	(junction
 		(at 74.93 63.5)
@@ -1936,16 +1944,6 @@
 			(type default)
 		)
 		(uuid "1c7f0d22-14fd-4a66-a805-711f4625a99c")
-	)
-	(wire
-		(pts
-			(xy 184.15 115.57) (xy 185.42 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1eff286c-a8a3-4d12-a7f1-4efcb3fb0ac4")
 	)
 	(wire
 		(pts
@@ -2556,6 +2554,16 @@
 			(type default)
 		)
 		(uuid "8cf2061f-50e8-49f4-8fd2-04cac3993c72")
+	)
+	(wire
+		(pts
+			(xy 184.15 115.57) (xy 185.42 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d562913-9572-4564-aee8-3ca723c2685a")
 	)
 	(wire
 		(pts
@@ -4764,6 +4772,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Floodlight_Custom_Symbols:Alpha_RV16AF-41")
+		(at 140.97 83.82 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4feb3167-97ff-4923-a45b-fd9b05cf094f")
+		(property "Reference" "VR3"
+			(at 140.97 73.914 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B1M"
+			(at 140.97 76.454 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Floodlight_Custom_Footprints:Alpha_RV16AF-41"
+			(at 140.97 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-blog.adafruit.com/uploads/2022/01/Taiwan-Alpha-16mm-pots-datasheet.pdf"
+			(at 140.97 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 140.97 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Control Name" "DRIVE2"
+			(at 140.97 78.994 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1b8d5dce-1347-4718-8419-de0fdff0918d")
+		)
+		(pin "1"
+			(uuid "ead42d42-245a-444d-b389-eba0f23d6366")
+		)
+		(pin "3"
+			(uuid "b9ef7aac-ae86-4122-9f9d-5af597657c15")
+		)
+		(instances
+			(project "triple-red-llama"
+				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
+					(reference "VR3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 220.98 151.13 0)
 		(unit 1)
@@ -5634,79 +5721,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Potentiometer_Small")
-		(at 269.24 87.63 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6f0b6e99-ddfd-43cf-af62-77261af9ebdf")
-		(property "Reference" "RV6"
-			(at 266.7 86.3599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "A10K"
-			(at 266.7 88.8999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Omeg_PC16BU_Vertical"
-			(at 269.24 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 269.24 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Potentiometer"
-			(at 269.24 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "b0bf4906-5f47-42e8-8b5d-da46fc98dff6")
-		)
-		(pin "1"
-			(uuid "9bdf463b-c248-4ef9-aa1a-4643138fbbd5")
-		)
-		(pin "2"
-			(uuid "6928949a-caec-44f1-ac39-d5458ab280ec")
-		)
-		(instances
-			(project "triple-red-llama"
-				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
-					(reference "RV6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 224.79 66.04 90)
 		(unit 1)
@@ -5775,80 +5789,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Potentiometer_Small")
-		(at 58.42 53.34 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6fea3629-ed42-4c1a-b27a-30e37e23c020")
-		(property "Reference" "RV1"
-			(at 56.388 46.228 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "B1M"
-			(at 56.388 48.768 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Omeg_PC16BU_Vertical"
-			(at 58.42 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 58.42 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Potentiometer"
-			(at 58.42 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "c9ee7996-a36e-4f4e-9e2e-fba8102e6684")
-		)
-		(pin "1"
-			(uuid "51e53ca0-afde-4f99-b699-91b27dba447f")
-		)
-		(pin "2"
-			(uuid "caf1ee76-ffae-4eab-96d4-aca20f2a90f8")
-		)
-		(instances
-			(project "triple-red-llama"
-				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
-					(reference "RV1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Potentiometer_Small")
+		(lib_id "Floodlight_Custom_Symbols:Alpha_RV16AF-41")
 		(at 228.6 55.88 270)
 		(mirror x)
 		(unit 1)
@@ -5856,26 +5797,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "74a1d144-4b11-4a75-ae77-f5526bb4fe3b")
-		(property "Reference" "RV5"
-			(at 226.568 48.768 90)
+		(uuid "75a759ad-16e7-433c-9a82-2d6b5bd239af")
+		(property "Reference" "VR5"
+			(at 228.6 45.974 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "B1M"
-			(at 226.568 51.308 90)
+			(at 228.6 48.514 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Omeg_PC16BU_Vertical"
+		(property "Footprint" "Floodlight_Custom_Footprints:Alpha_RV16AF-41"
 			(at 228.6 55.88 0)
 			(effects
 				(font
@@ -5884,7 +5823,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://cdn-blog.adafruit.com/uploads/2022/01/Taiwan-Alpha-16mm-pots-datasheet.pdf"
 			(at 228.6 55.88 0)
 			(effects
 				(font
@@ -5902,19 +5841,27 @@
 				(hide yes)
 			)
 		)
-		(pin "3"
-			(uuid "1d79e54b-7120-4269-9f50-501e20dbad09")
-		)
-		(pin "1"
-			(uuid "d4eafd62-46e1-427c-b85f-b77ff89a502d")
+		(property "Control Name" "DRIVE3"
+			(at 228.6 51.054 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "be696e76-5f9c-4549-8cb2-04a734265ce1")
+			(uuid "72992b34-1444-4ded-8a55-2b71b7297824")
+		)
+		(pin "1"
+			(uuid "c741d11a-f2ac-40f6-8fb7-b1a09ef7d516")
+		)
+		(pin "3"
+			(uuid "4da8a7d7-c944-4453-923d-cee8a4cd8efe")
 		)
 		(instances
 			(project "triple-red-llama"
 				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
-					(reference "RV5")
+					(reference "VR5")
 					(unit 1)
 				)
 			)
@@ -6457,6 +6404,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Floodlight_Custom_Symbols:Alpha_RV16AF-41")
+		(at 58.42 53.34 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8dbe3aa8-a927-432b-9f85-aef60932b4af")
+		(property "Reference" "VR1"
+			(at 58.42 43.434 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B1M"
+			(at 58.42 45.974 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Floodlight_Custom_Footprints:Alpha_RV16AF-41"
+			(at 58.42 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-blog.adafruit.com/uploads/2022/01/Taiwan-Alpha-16mm-pots-datasheet.pdf"
+			(at 58.42 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 58.42 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Control Name" "DRIVE1"
+			(at 58.42 48.514 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bae734ca-0a6f-48a9-bce4-d839e58a2530")
+		)
+		(pin "1"
+			(uuid "f2078545-e78b-484c-bb79-e2ae493951f4")
+		)
+		(pin "3"
+			(uuid "bc14215c-614a-4382-aa99-140a1ad08221")
+		)
+		(instances
+			(project ""
+				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
+					(reference "VR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 109.22 31.75 0)
 		(unit 1)
@@ -6719,79 +6745,6 @@
 			(project "triple-red-llama"
 				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Potentiometer_Small")
-		(at 181.61 115.57 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9663ec47-a149-4f06-892b-c559b80975c2")
-		(property "Reference" "RV4"
-			(at 179.07 114.2999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "A10K"
-			(at 179.07 116.8399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Omeg_PC16BU_Vertical"
-			(at 181.61 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 181.61 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Potentiometer"
-			(at 181.61 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "bc79ab63-708c-4b5f-afd6-fe761a686f5e")
-		)
-		(pin "1"
-			(uuid "1bc25fe9-49bf-47eb-a40c-a33c33ee919a")
-		)
-		(pin "2"
-			(uuid "69329e19-a4be-4acc-9db6-1021a4839222")
-		)
-		(instances
-			(project "triple-red-llama"
-				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
-					(reference "RV4")
 					(unit 1)
 				)
 			)
@@ -8043,6 +7996,172 @@
 		)
 	)
 	(symbol
+		(lib_id "Floodlight_Custom_Symbols:Alpha_RV16AF-41")
+		(at 181.61 115.57 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d34dbfbe-473e-413a-b9b3-ba5872fb82e1")
+		(property "Reference" "VR4"
+			(at 179.07 113.0299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "A10K"
+			(at 179.07 115.5699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Floodlight_Custom_Footprints:Alpha_RV16AF-41"
+			(at 181.61 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-blog.adafruit.com/uploads/2022/01/Taiwan-Alpha-16mm-pots-datasheet.pdf"
+			(at 181.61 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 181.61 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Control Name" "VOLUME2"
+			(at 179.07 118.1099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "2"
+			(uuid "2f16efbc-40c7-4f13-8f9c-ab60d522b207")
+		)
+		(pin "1"
+			(uuid "c16faee9-816f-4aa9-8405-5088a2d8dfc3")
+		)
+		(pin "3"
+			(uuid "c80602ff-5b58-4a45-b17a-91bc279512e9")
+		)
+		(instances
+			(project "triple-red-llama"
+				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
+					(reference "VR4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Floodlight_Custom_Symbols:Alpha_RV16AF-41")
+		(at 269.24 87.63 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d52c4dfe-6d30-4f7b-967f-a8a692591da9")
+		(property "Reference" "VR6"
+			(at 266.7 85.0899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "A10K"
+			(at 266.7 87.6299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Floodlight_Custom_Footprints:Alpha_RV16AF-41"
+			(at 269.24 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-blog.adafruit.com/uploads/2022/01/Taiwan-Alpha-16mm-pots-datasheet.pdf"
+			(at 269.24 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 269.24 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Control Name" "VOLUME3"
+			(at 266.7 90.1699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "2"
+			(uuid "5850d9cc-17b9-499c-88fc-d45ebb54f43d")
+		)
+		(pin "1"
+			(uuid "55685bf0-64fa-4280-b192-ec461ccc980e")
+		)
+		(pin "3"
+			(uuid "f6fbbd3f-4851-4200-9de9-c6fb72830ec9")
+		)
+		(instances
+			(project "triple-red-llama"
+				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
+					(reference "VR6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 201.93 80.01 270)
 		(unit 1)
@@ -8282,6 +8401,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Floodlight_Custom_Symbols:Alpha_RV16AF-41")
+		(at 99.06 85.09 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd5c8a20-2a93-4a54-a94f-dd140a66d99c")
+		(property "Reference" "VR2"
+			(at 96.52 82.5499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "A10K"
+			(at 96.52 85.0899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Floodlight_Custom_Footprints:Alpha_RV16AF-41"
+			(at 99.06 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-blog.adafruit.com/uploads/2022/01/Taiwan-Alpha-16mm-pots-datasheet.pdf"
+			(at 99.06 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 99.06 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Control Name" "VOLUME1"
+			(at 96.52 87.6299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "2"
+			(uuid "9373bb75-709b-4564-a2c4-a48effeae04a")
+		)
+		(pin "1"
+			(uuid "89b54c46-ef99-467e-b989-c2377b485cf7")
+		)
+		(pin "3"
+			(uuid "29297a89-0f10-4f25-88db-88b1d3b6f2da")
+		)
+		(instances
+			(project ""
+				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
+					(reference "VR2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "4xxx:4049")
 		(at 137.16 107.95 0)
 		(unit 3)
@@ -8381,79 +8583,6 @@
 				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
 					(reference "U1")
 					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Potentiometer_Small")
-		(at 99.06 85.09 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "de024086-15e2-476c-ba3a-1f26bcf2f163")
-		(property "Reference" "RV2"
-			(at 96.52 83.8199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "A10K"
-			(at 96.52 86.3599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Omeg_PC16BU_Vertical"
-			(at 99.06 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 99.06 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Potentiometer"
-			(at 99.06 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "eb5a8999-5453-4325-8790-192fece27e23")
-		)
-		(pin "1"
-			(uuid "31b8656e-5ff3-4845-bd21-40e027ec2859")
-		)
-		(pin "2"
-			(uuid "be48e6b3-c653-4a6f-b034-f5438c86336a")
-		)
-		(instances
-			(project "triple-red-llama"
-				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
-					(reference "RV2")
-					(unit 1)
 				)
 			)
 		)
@@ -9125,79 +9254,6 @@
 			(project "triple-red-llama"
 				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Potentiometer_Small")
-		(at 140.97 83.82 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fb59d162-eb8a-4abe-99dd-6c8ba2f76765")
-		(property "Reference" "RV3"
-			(at 138.938 76.708 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "B1M"
-			(at 138.938 79.248 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Omeg_PC16BU_Vertical"
-			(at 140.97 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 140.97 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Potentiometer"
-			(at 140.97 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "aa01d73f-e4bc-4975-a13a-0de3928ab387")
-		)
-		(pin "1"
-			(uuid "b997c031-ff7c-4067-9212-3a8bc2f70675")
-		)
-		(pin "2"
-			(uuid "f31d3d2c-9397-46f5-b8aa-522f8a5ed83a")
-		)
-		(instances
-			(project "triple-red-llama"
-				(path "/53ab2c0f-0662-4a1a-8452-36087ee46275"
-					(reference "RV3")
 					(unit 1)
 				)
 			)
